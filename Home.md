@@ -1,12 +1,22 @@
 # Welcome to the Raspberry Pi wiki!
-
+## Enable UART offline, before first boot
+Add _enable_uart=1_ at the end of file _/boot/config.txt_.
+```bash
+sudo nano /boot/config.txt
+```
 ## Mount Image
-``
-pi@raspberry:~ $ fdisk -l 2019-09-26-raspbian-buster-full.img  
-Device                                    Boot  Start      End  Sectors  Size Id Type  
-2019-09-26-raspbian-buster-full_uart.img1        8192   532479   524288  256M  c W95 FAT32 (LBA)  
-2019-09-26-raspbian-buster-full_uart.img2      532480 13303807 12771328  6.1G 83 Linux  
-``
+```bash
+pi@raspberry:~ $ fdisk -l 2019-09-26-raspbian-buster-full.img
 
-
-
+Device                               Boot  Start      End  Sectors  Size Id Type
+2019-09-26-raspbian-buster-full.img1        8192   532479   524288  256M  c W95 FAT32 (LBA)
+2019-09-26-raspbian-buster-full.img2      532480 13303807 12771328  6.1G 83 Linux
+```
+* 1st partition 512 * 8192 = 4194304
+* 2nd partition 512 * 532480 = 272629760
+```bash
+pi@raspberry:~ $ sudo mkdir /mnt/img1
+pi@raspberry:~ $ sudo mkdir /mnt/img2
+pi@raspberry:~ $ sudo mount -v -o offset=4194304 -t vfat 2019-09-26-raspbian-buster-full.img /mnt/img1
+pi@raspberry:~ $ sudo mount -v -o offset=272629760 -t ext4 2019-09-26-raspbian-buster-full.img /mnt/img2
+```
