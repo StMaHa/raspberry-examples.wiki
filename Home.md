@@ -1,5 +1,5 @@
 # Welcome to the Raspberry Pi wiki!
-## Enable UART offline, before first boot
+## Enable UART for headless use of Raspberry Pi
 Add _enable_uart=1_ at the end of file _/boot/config.txt_.
 ```bash
 sudo nano /boot/config.txt
