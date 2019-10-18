@@ -28,4 +28,3 @@ pi@raspberry:~ $ sudo mkdir /mnt/img2
 pi@raspberry:~ $ sudo mount -v -o offset=4194304 -t vfat 2019-09-26-raspbian-buster-full.img /mnt/img1
 pi@raspberry:~ $ sudo mount -v -o offset=272629760 -t ext4 2019-09-26-raspbian-buster-full.img /mnt/img2
 ```
-(c) Raspberry Pi is a trademark of the Raspberry Pi Foundation.
