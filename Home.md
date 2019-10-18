@@ -1,10 +1,10 @@
 # Welcome to my Raspberry Pi wiki!
-## GPIO pin header
+## GPIO pin Header
 **!!!ATTENTION!!!**  
-Allways Keep in mind, that current of the GPIO pins is limited and should not be exceeded.  
-Voltage is also limited. All input pins must not get a voltage higher than 3.3V. 
-If a device which needs higher voltage (e.g. 5V) should be connected to the Raspberry Pi use a voltage devider or a level shifter.  
-For correct limits please have a look to the official Raspberry Pi web pages.  
+Be aware that the current of the GPIO pins is limited.  
+Also the voltage of the GPIO pins is limited. The voltage of an input pin must not exceed 3.3V.  
+If a device, which needs higher voltage (e.g. 5V), should be connected to the Raspberry Pi, please use a voltage devider or a level shifter.  
+For the correct limits please check the official web pages of the Raspberry Pi.  
 ![GPIO pin header](https://github.com/StMa-Ha/raspberry-examples/blob/master/GPIO.jpg)
 ## Enable UART for headless use of Raspberry Pi
 Mount image or SD Card and  
@@ -28,4 +28,4 @@ pi@raspberry:~ $ sudo mkdir /mnt/img2
 pi@raspberry:~ $ sudo mount -v -o offset=4194304 -t vfat 2019-09-26-raspbian-buster-full.img /mnt/img1
 pi@raspberry:~ $ sudo mount -v -o offset=272629760 -t ext4 2019-09-26-raspbian-buster-full.img /mnt/img2
 ```
-(C) Raspberry Pi is a trademark of the Raspberry Pi Foundation.
+(c) Raspberry Pi is a trademark of the Raspberry Pi Foundation.
