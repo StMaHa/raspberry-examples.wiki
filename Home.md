@@ -1,4 +1,4 @@
-# Welcome to my Raspberry Pi wiki!
+# My Raspberry Pi notes!
 ## GPIO pin Header
 **!!!ATTENTION!!!**  
 Allways keep in mind, that the current of the GPIO pins is limited and should not be exceeded.  
