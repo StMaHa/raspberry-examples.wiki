@@ -1,6 +1,6 @@
 # Welcome to my Raspberry Pi wiki!
 ## GPIO pin Header
-
+![GPIO pin header](https://github.com/StMa-Ha/raspberry-examples/blob/master/GPIO.jpg)
 ## Enable UART for headless use of Raspberry Pi
 Mount image or SD Card and  
 add _enable_uart=1_ at the end of file _config.txt_ on the boot partition.
