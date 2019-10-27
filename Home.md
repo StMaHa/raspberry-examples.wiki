@@ -28,3 +28,13 @@ pi@raspberry:~ $ sudo mkdir /mnt/img2
 pi@raspberry:~ $ sudo mount -v -o offset=4194304 -t vfat 2019-09-26-raspbian-buster-full.img /mnt/img1
 pi@raspberry:~ $ sudo mount -v -o offset=272629760 -t ext4 2019-09-26-raspbian-buster-full.img /mnt/img2
 ```
+## Isolation of CPU cores
+> Core 1 = 0  
+> Core 2 = 1  
+> Core 3 = 2  
+> Core 4 = 3 
+
+Adding '_isolcpus=2,3_' to '_/boot/cmdline.txt_' will isolate core 3 and 4.  
+To verify call:  
+* cat /sys/devices/system/cpu/isolated  _will show isolted cpus_
+* htop  _will show two lazy cpus_
