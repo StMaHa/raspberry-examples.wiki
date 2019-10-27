@@ -36,5 +36,5 @@ pi@raspberry:~ $ sudo mount -v -o offset=272629760 -t ext4 2019-09-26-raspbian-b
 
 Adding '_isolcpus=2,3_' to '_/boot/cmdline.txt_' will isolate core 3 and 4.  
 To verify call:  
-* cat /sys/devices/system/cpu/isolated  _will show isolted cpus_
-* htop  _will show two lazy cpus_
+* cat /sys/devices/system/cpu/isolated  _# will show isolted cpus_
+* htop  _# will show two lazy cpus_
