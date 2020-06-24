@@ -39,7 +39,7 @@ To verify call:
 * cat /sys/devices/system/cpu/isolated  _# will show isolted cpus_
 * htop  _# will show two lazy cpus_
 
-## Setup XFCE4
+## Setup XFCE4 on Raspberry Pi
 To be able to use network (LAN/WIFI) and bluetooth on the XFCE4 desktop, the network-manager-gnome and blueman are needed.
 To make them work and to see the icons on the menu disable the client dhcp (dhcpcd).
 ```bash
