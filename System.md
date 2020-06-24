@@ -1,3 +1,11 @@
+## Enable UART for headless use of Raspberry Pi
+In case there is no monitor connected to your Pi...
+Mount image or SD Card and  
+add _enable_uart=1_ at the end of file _config.txt_ on the **boot** partition.
+```bash
+sudo nano config.txt
+```
+
 ## Isolation of CPU cores
 > Core 1 = 0  
 > Core 2 = 1  
