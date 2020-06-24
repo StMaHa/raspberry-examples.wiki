@@ -1,6 +1,10 @@
 * [Home](https://github.com/StMaHa/raspberry-examples/wiki/Home)
 * [GPIO](https://github.com/StMaHa/raspberry-examples/wiki/GPIO)
+  * [GPIO pin Header](https://github.com/StMaHa/raspberry-examples/wiki/GPIO#gpio-pin-header)
 * [System](https://github.com/StMaHa/raspberry-examples/wiki/System)
+  * [Enable UART for headless use](https://github.com/StMaHa/raspberry-examples/wiki/System#enable-uart-for-headless-use-of-raspberry-pi
+  * [Isolation of CPU cores](https://github.com/StMaHa/raspberry-examples/wiki/System#isolation-of-cpu-cores)
 * [Desktop](https://github.com/StMaHa/raspberry-examples/wiki/Desktop)
   * [Setup XFCE4 on Raspberry Pi](https://github.com/StMaHa/raspberry-examples/wiki/Desktop#setup-xfce4-on-raspberry-pi)
 * [Image](https://github.com/StMaHa/raspberry-examples/wiki/Image)
+  * [Mount image](https://github.com/StMaHa/raspberry-examples/wiki/Image#mount-image)
