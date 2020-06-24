@@ -14,5 +14,5 @@ sudo nano config.txt
 
 Adding '_isolcpus=2,3_' to '_/boot/cmdline.txt_' will isolate core 3 and 4.  
 To verify call:  
-* cat /sys/devices/system/cpu/isolated  _# will show isolted cpus_
+* cat /sys/devices/system/cpu/isolated  _# will show isolated cpus_
 * htop  _# will show two lazy cpus_
