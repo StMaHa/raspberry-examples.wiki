@@ -2,4 +2,5 @@
 * [GPIO](https://github.com/StMaHa/raspberry-examples/wiki/GPIO)
 * [System](https://github.com/StMaHa/raspberry-examples/wiki/System)
 * [Desktop](https://github.com/StMaHa/raspberry-examples/wiki/Desktop)
+  * [Setup XFCE4 on Raspberry Pi](https://github.com/StMaHa/raspberry-examples/wiki/Desktop#setup-xfce4-on-raspberry-pi)
 * [Image](https://github.com/StMaHa/raspberry-examples/wiki/Image)
