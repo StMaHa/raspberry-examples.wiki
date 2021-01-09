@@ -1,3 +1,3 @@
-[here](https://github.com/StMaHa/raspberry-setup/wiki)
+[go here](https://github.com/StMaHa/raspberry-setup/wiki)
 
 
