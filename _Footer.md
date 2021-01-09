@@ -1,1 +1,0 @@
-(c) Raspberry Pi is a trademark of the Raspberry Pi Foundation.
